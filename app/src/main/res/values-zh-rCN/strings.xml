@@ -2010,6 +2010,12 @@
     <string name="connection_chain">代理链：%1$s</string>
     <string name="connection_direct">直连</string>
     <string name="connection_closed_at">%1$s 前关闭</string>
+    <string name="connection_time_just_now">刚刚</string>
+    <string name="connection_time_seconds_ago">%1$d 秒前</string>
+    <string name="connection_time_minutes_ago">%1$d 分钟前</string>
+    <string name="connection_time_hours_ago">%1$d 小时前</string>
+    <string name="connection_time_closed_duration">已关闭 · %1$ds</string>
+    <string name="connection_time_closed">已关闭</string>
     <string name="connection_close">关闭此连接</string>
     <string name="connection_card_description">%1$s 连接到 %2$s</string>
     <string name="live_graph_traffic">流量</string>

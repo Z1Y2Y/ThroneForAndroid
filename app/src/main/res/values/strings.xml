@@ -2197,6 +2197,12 @@
     <string name="connection_chain">Proxy chain: %1$s</string>
     <string name="connection_direct">direct</string>
     <string name="connection_closed_at">Closed %1$s ago</string>
+    <string name="connection_time_just_now">Just now</string>
+    <string name="connection_time_seconds_ago">%1$d sec ago</string>
+    <string name="connection_time_minutes_ago">%1$d min ago</string>
+    <string name="connection_time_hours_ago">%1$d hr ago</string>
+    <string name="connection_time_closed_duration">Closed · %1$ds</string>
+    <string name="connection_time_closed">Closed</string>
     <string name="connection_close">Close connection</string>
     <string name="connection_card_description">%1$s to %2$s</string>
     <string name="live_graph_traffic">Traffic</string>

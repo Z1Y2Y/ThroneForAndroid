@@ -113,6 +113,8 @@
     <color name="color_route_direct">#43A047</color>
     <color name="color_route_proxy">#1E88E5</color>
     <color name="color_route_config">#8E24AA</color>
+    <color name="connection_download">#10B981</color>
+    <color name="connection_upload">#3B82F6</color>
 
     <!-- Default thin card border: about 12% black (night: values-night/colors.xml) -->
     <color name="card_stroke">#29000000</color>
