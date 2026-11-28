@@ -46,7 +46,7 @@ internal object SortAppearanceDialog {
             sortSelection,
             listOf(
                 Choice(ORIGINAL, R.string.profiles_sort_original) {
-                    host.currentGroup()?.let { GroupActions.stopSorting(host, it.id) }
+                    host.currentGroup()?.let { GroupActions.restoreOriginalOrder(host, it.id) }
                 },
                 Choice(BY_NAME, R.string.profiles_sort_name) {
                     host.currentGroup()?.let { GroupActions.sort(host, it.id, GroupSortMethod.BY_NAME, false) }

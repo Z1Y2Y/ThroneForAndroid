@@ -64,10 +64,11 @@ class ConnectionsAdapter(
             packageName.text = ownerPackage ?: path
             packageName.isVisible = packageName.text.isNotBlank()
             val fallback = ContextCompat.getDrawable(context, R.drawable.ic_navigation_apps)
+                ?: context.packageManager.defaultActivityIcon
             icon.setImageDrawable(
                 ownerPackage?.let { name ->
                     icons.getOrPut(name) {
-                        runCatching { application?.loadIcon(context.packageManager) }.getOrNull() ?: fallback!!
+                        runCatching { application?.loadIcon(context.packageManager) }.getOrNull() ?: fallback
                     }
                 } ?: fallback,
             )

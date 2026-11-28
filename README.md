@@ -1,7 +1,7 @@
 # MyTheone（基于 ThroneForAndroid）
 
 > 📢 **Telegram 交流频道**：[https://t.me/OwnBoxs](https://t.me/OwnBoxs)<br>
-> 基于 ThroneForAndroid v2.2.0 与 sing-box，保留 MyTheone 定制并优化交互体验与网络稳定性。
+> 基于 ThroneForAndroid v2.3.0 与 sing-box，保留 MyTheone 定制并优化交互体验与网络稳定性。
 
 ---
 
@@ -25,7 +25,7 @@
 
 * 📶 **TUN 180s 长连接抗断流**：UDP 超时放宽至 180 秒，结合平滑切换打断与全锥型 NAT，彻底解决通话与息屏断流。
 
-* 🔄 **官方 v2.2.0 特性同步**：新增服务可用性检测、路由路径测试、自动选择分层与真实连接学习、逐跳测速、节点置顶、QUIC Opener 与多 DNS 并发竞速。
+* 🔄 **官方 v2.3.0 特性同步**：基于上游完整 v2.3.0 代码，包含 WARP/DNS 扫描与 IP 列表源、订阅国家过滤和详情卡片、VPN 认证挑战通知输入、测速结果类型选择及多项后台省电与稳定性修复。
 
 * 📦 **独立包名无感升级**：采用 MyTheone 独立包名 `com.nb4a.thronef`，与官方原版并存，版本规范递增，覆盖安装不报错。
 
