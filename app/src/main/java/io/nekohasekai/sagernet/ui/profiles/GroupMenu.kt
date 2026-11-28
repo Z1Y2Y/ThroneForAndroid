@@ -15,7 +15,6 @@ import io.nekohasekai.sagernet.database.TestBy
 import io.nekohasekai.sagernet.database.TrafficBy
 import io.nekohasekai.sagernet.database.TypeBy
 import io.nekohasekai.sagernet.ui.ConfigurationFragment
-import io.nekohasekai.sagernet.ui.test.TestSessionClient
 
 /** The ⋮ menu of the profiles screen: actions on the current tab's group (the desktop's Groups menu). */
 class GroupMenu(private val host: ConfigurationFragment) {
@@ -124,7 +123,6 @@ class GroupMenu(private val host: ConfigurationFragment) {
     fun prepare(menu: Menu) {
         val group = host.currentGroup()
         menu.findItem(R.id.action_update_subscription)?.isVisible = group?.isSubscription == true
-        menu.findItem(R.id.action_test_stop)?.isVisible = host.testState.running
         menu.findItem(if (host.doubleColumn) R.id.action_profile_layout_double else R.id.action_profile_layout_single)?.isChecked = true
         menu.findItem(if (DataStore.profileCardOutline) R.id.action_profile_card_stroke else R.id.action_profile_card_classic)?.isChecked = true
         menu.findItem(R.id.action_profile_display_concise)?.isChecked = host.compactRows
@@ -165,11 +163,8 @@ class GroupMenu(private val host: ConfigurationFragment) {
     }
 
     fun onMenuItemClick(item: MenuItem): Boolean {
-        when (item.itemId) {
-            R.id.action_test_stop -> TestSessionClient.stop()
-            else -> return onGroupItemClick(item, host.currentGroup() ?: return false)
-        }
-        return true
+        val group = host.currentGroup() ?: return false
+        return onGroupItemClick(item, group)
     }
 
     private fun onGroupItemClick(item: MenuItem, group: ProxyGroup): Boolean {

@@ -137,10 +137,6 @@
                     <item
                         android:id="@+id/action_test_service"
                         android:title="@string/service_check" />
-                    <item
-                        android:id="@+id/action_test_stop"
-                        android:title="@string/profiles_test_stop"
-                        android:visible="false" />
                 </group>
                 <group android:id="@+id/group_menu_domains">
                     <item
@@ -149,20 +145,26 @@
                 </group>
                 <group android:id="@+id/group_menu_cleanup">
                     <item
-                        android:id="@+id/action_clear_results_latency"
-                        android:title="@string/profiles_show_latency" />
-                    <item
-                        android:id="@+id/action_clear_results_exit_ip"
-                        android:title="@string/profiles_show_out_ip" />
-                    <item
-                        android:id="@+id/action_clear_results_speed"
-                        android:title="@string/profiles_show_speed" />
-                    <item
-                        android:id="@+id/action_clear_results_services"
-                        android:title="@string/service_check_services" />
-                    <item
-                        android:id="@+id/action_clear_test_results"
-                        android:title="@string/connection_test_clear_results" />
+                        android:id="@+id/action_clear_results"
+                        android:title="@string/profiles_clear_results">
+                        <menu>
+                            <item
+                                android:id="@+id/action_clear_results_latency"
+                                android:title="@string/profiles_show_latency" />
+                            <item
+                                android:id="@+id/action_clear_results_exit_ip"
+                                android:title="@string/profiles_show_out_ip" />
+                            <item
+                                android:id="@+id/action_clear_results_speed"
+                                android:title="@string/profiles_show_speed" />
+                            <item
+                                android:id="@+id/action_clear_results_services"
+                                android:title="@string/service_check_services" />
+                            <item
+                                android:id="@+id/action_clear_test_results"
+                                android:title="@string/profiles_clear_results_all" />
+                        </menu>
+                    </item>
                     <item
                         android:id="@+id/action_clear_traffic_statistics"
                         android:title="@string/clear_traffic_statistics" />
